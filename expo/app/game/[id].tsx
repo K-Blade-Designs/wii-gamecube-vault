@@ -73,6 +73,20 @@ export default function GameScreen() {
         {game.description || "No description has been written for this game yet."}
       </Text>
 
+      {game.otherNames.length ? (
+        <View className="mt-inset gap-stack">
+          <Text className="text-[15px] font-semibold">Also released as</Text>
+          {game.otherNames.map((other) => (
+            <View key={other.name} className="flex-row gap-stack">
+              <Text className="text-[17px] leading-[24px]">•</Text>
+              <Text className="flex-1 text-[17px] leading-[24px]" selectable>
+                {other.name} <Text className="text-[17px] leading-[24px] text-muted-foreground">({other.regions})</Text>
+              </Text>
+            </View>
+          ))}
+        </View>
+      ) : null}
+
       <View className="mt-group rounded-card bg-card">
         {facts.map(([label, value], i) => (
           <Fact key={label} label={label} value={value} last={i === facts.length - 1} />

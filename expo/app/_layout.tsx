@@ -91,7 +91,21 @@ export default function RootLayout() {
                       headerShown: false,
                       ...platformStackOptions,
                     }}
-                  />
+                  >
+                    <Stack.Screen
+                      name="index"
+                      options={{
+                        headerShown: true,
+                        title: "Game Library",
+                        headerLargeTitleEnabled: true,
+                        headerShadowVisible: false,
+                        headerStyle:
+                          Platform.OS === "web"
+                            ? { backgroundColor: navigationThemes[scheme].colors.background }
+                            : undefined,
+                      }}
+                    />
+                  </Stack>
                 </ExpandHost>
                 <ToastHost />
               </ThemeProvider>

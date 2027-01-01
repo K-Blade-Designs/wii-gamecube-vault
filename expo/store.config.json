@@ -1,0 +1,33 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "Game Library: Browse Games",
+        "subtitle": "Discover titles and details",
+        "description": "Find your next game and learn what makes it worth playing.\n\nGame Library gives you a simple place to browse a collection of games. Scroll through the list, open any title, and read a short overview in the About this game section.\n\nSome games come out on more than one release. When that is the case, the Also released as section points you to the other versions, so you can see how a title connects to the rest of the collection.\n\nThe layout is clean and quick to move around in. If a search turns up nothing, you are told plainly, and if a game is not in the library, you get a clear message and a way back to the home screen.\n\nOpen the library and start exploring.",
+        "keywords": [
+          "catalog",
+          "collection",
+          "videogame",
+          "releases",
+          "explore",
+          "info",
+          "overview",
+          "guide",
+          "database"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "Game Library",
+        "shortDescription": "Browse a collection of games and read details about each title.",
+        "fullDescription": "Game Library is a simple way to browse a collection of games and learn more about each one.\n\nStart on the home screen, where the full list of titles is ready to scroll. Tap any entry to open its page and read the About this game section for a short overview of what it is.\n\nMany titles have been released more than once. The Also released as section on a game page lists those other releases, which makes it easy to see how related versions fit together.\n\nThe app keeps things clear when something is missing. If nothing matches, it lets you know that no games were found. If a page points to a title that is not in the catalog, a message explains this and you can return to the home screen with one tap.\n\nWhat you can do:\n- Browse the collection of games in one list\n- Open a detail page for any title\n- Read an overview in the About this game section\n- See other releases of the same title\n- Jump back to the home screen from any missing page\n\nThe interface is clean and responsive, so moving between the list and the detail pages feels smooth. Install it to explore the catalog and find out more about the titles inside."
+      }
+    }
+  }
+}
